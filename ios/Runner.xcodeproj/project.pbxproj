@@ -1,0 +1,20 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 54;
+  objects = {
+    A1 = {isa = PBXProject; buildConfigurationList = A2; compatibilityVersion = "Xcode 9.3"; mainGroup = A3; targets = (A4,);};
+    A2 = {isa = XCConfigurationList; buildConfigurations = (A5,A6,A7); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+    A3 = {isa = PBXGroup; children = (); sourceTree = "<group>";};
+    A4 = {isa = PBXNativeTarget; buildConfigurationList = A8; buildPhases = (); buildRules = (); dependencies = (); name = Runner; productName = Runner; productType = "com.apple.product-type.application";};
+    A5 = {isa = XCBuildConfiguration; buildSettings = {}; name = Debug;};
+    A6 = {isa = XCBuildConfiguration; buildSettings = {}; name = Release;};
+    A7 = {isa = XCBuildConfiguration; buildSettings = {}; name = Profile;};
+    A8 = {isa = XCConfigurationList; buildConfigurations = (A9,A10,A11); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+    A9 = {isa = XCBuildConfiguration; buildSettings = {INFOPLIST_FILE = Runner/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.gdn.tech.appcupones; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0;}; name = Debug;};
+    A10 = {isa = XCBuildConfiguration; buildSettings = {INFOPLIST_FILE = Runner/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.gdn.tech.appcupones; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0;}; name = Release;};
+    A11 = {isa = XCBuildConfiguration; buildSettings = {INFOPLIST_FILE = Runner/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.gdn.tech.appcupones; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0;}; name = Profile;};
+  };
+  rootObject = A1;
+}
